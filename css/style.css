@@ -1804,3 +1804,40 @@ select.form-control:focus::-ms-value {
   text-align: end;
   font-size: 14px;
 }
+
+.document-years {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px auto;
+}
+.document-years button {
+  padding: 10px 18px;
+  border: 1px solid #c8ced4;
+  border-radius: 6px;
+  background: white;
+  color: #252b42;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.document-years button[aria-selected="true"] {
+  background: #252b42;
+  border-color: #252b42;
+  color: white;
+}
+.document-list {
+  max-width: 780px;
+  margin: 0 auto;
+}
+.document-list a {
+  display: block;
+  padding: 14px 10px;
+  border-bottom: 1px solid #dce0e4;
+  color: #252b42;
+  line-height: 1.5;
+}
+.document-list a:hover, .document-list a:focus-visible {
+  text-decoration: underline;
+}
